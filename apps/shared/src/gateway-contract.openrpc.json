@@ -37592,6 +37592,18 @@
             "title": "Isnoproject",
             "type": "boolean"
           },
+          "inArchivedProject": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Inarchivedproject"
+          },
           "folders": {
             "anyOf": [
               {
